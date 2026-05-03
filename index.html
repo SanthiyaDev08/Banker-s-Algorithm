@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Banker's Algorithm Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Banker's Algorithm Simulator</h1>
+
+<label>Number of Processes:</label>
+<input type="number" id="processes">
+
+<label>Number of Resources:</label>
+<input type="number" id="resources">
+
+<button onclick="generateInputs()">Generate Tables</button>
+
+<div id="tables"></div>
+
+<button onclick="calculate()">Check Safe State</button>
+
+<h2 id="result"></h2>
+
+<script src="script.js"></script>
+</body>
+</html>
